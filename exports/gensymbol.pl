@@ -179,7 +179,8 @@
  dpotrf, 
  dtrti2, 
  dtrtri, 
- dpotri, 
+ dpotri,
+ dlaqz0,
 );
 
 @lapackobjsc = (
@@ -210,6 +211,7 @@ zpotrf,
 ztrti2,
 ztrtri,
 zpotri,
+zlaqz0,
 );
 
 
